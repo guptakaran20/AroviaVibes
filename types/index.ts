@@ -1,3 +1,5 @@
+import type { ProductCategory } from "@/constants/categories";
+
 export interface Product {
   id: string;
   name: string;
@@ -6,7 +8,7 @@ export interface Product {
   description: string;
   price: number;
   discount_price?: number;
-  category: 'Men' | 'Women' | 'Unisex';
+  category: ProductCategory;
   image_url: string;
   secondary_image_url?: string;
   images: string[];

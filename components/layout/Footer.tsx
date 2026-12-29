@@ -37,6 +37,7 @@ export const Footer = () => {
               <li><Link href="/shop?category=Men" className="text-neutral-400 hover:text-white transition-colors text-sm uppercase tracking-premium">Men</Link></li>
               <li><Link href="/shop?category=Women" className="text-neutral-400 hover:text-white transition-colors text-sm uppercase tracking-premium">Women</Link></li>
               <li><Link href="/shop?category=Unisex" className="text-neutral-400 hover:text-white transition-colors text-sm uppercase tracking-premium">Unisex</Link></li>
+              <li><Link href="/shop?category=Body+Wash" className="text-neutral-400 hover:text-white transition-colors text-sm uppercase tracking-premium">Body Wash</Link></li>
             </ul>
           </div>
 
