@@ -70,7 +70,7 @@ export default function Home() {
       {/* Category Section */}
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="relative group h-[500px] overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&q=80&w=1000"
@@ -93,6 +93,19 @@ export default function Home() {
               <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center space-y-4">
                 <h3 className="text-4xl font-serif tracking-widest text-white">FOR HIM</h3>
                 <a href="/shop?category=Men" className="text-primary border-b border-primary text-sm uppercase tracking-widest hover:text-white hover:border-white transition-colors pb-1">
+                  Discover Collection
+                </a>
+              </div>
+            </div>
+            <div className="relative group h-[500px] md:col-span-2 lg:col-span-1 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1772038786507-647371ac686b?auto=format&fit=crop&q=80&w=1000"
+                alt="Body Wash Collection"
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center space-y-4">
+                <h3 className="text-4xl font-serif tracking-widest text-white">BODY WASH</h3>
+                <a href="/shop?category=Body+Wash" className="text-primary border-b border-primary text-sm uppercase tracking-widest hover:text-white hover:border-white transition-colors pb-1">
                   Discover Collection
                 </a>
               </div>

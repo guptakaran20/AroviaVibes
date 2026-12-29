@@ -6,8 +6,9 @@ import { ProductCard } from "@/components/products/ProductCard";
 import { productService } from "@/services/products";
 import { Product } from "@/types";
 import { cn } from "@/lib/utils";
+import { PRODUCT_CATEGORIES } from "@/constants/categories";
 
-const categories = ["All", "Men", "Women", "Unisex"];
+const categories: string[] = ["All", ...PRODUCT_CATEGORIES];
 
 export default function ShopContent() {
   const searchParams = useSearchParams();
@@ -64,7 +65,9 @@ export default function ShopContent() {
                   The <span className="text-primary italic">Collection</span>
                 </h1>
                 <p className="text-neutral-400 text-sm uppercase tracking-luxury">
-                  Refined fragrances for every mood and moment
+                  {activeCategory === "Body Wash"
+                    ? "Body washes for your everyday ritual"
+                    : "Refined fragrances for every mood and moment"}
                 </p>
               </div>
       
@@ -75,7 +78,7 @@ export default function ShopContent() {
                     key={cat}
                     onClick={() => handleCategoryChange(cat)}
                     className={cn(
-                      "px-6 py-2 text-xs uppercase tracking-widest transition-all duration-300 relative",
+                      "px-6 py-2 text-xs uppercase tracking-widest whitespace-nowrap transition-all duration-300 relative",
                       activeCategory === cat 
                         ? "text-primary font-bold" 
                         : "text-neutral-500 hover:text-white"
@@ -98,12 +101,16 @@ export default function ShopContent() {
               </div>
             ) : (
               <div className="py-24 text-center space-y-4">
-                <p className="text-neutral-500 uppercase tracking-widest text-sm">No products found in this category</p>
+                <p className="text-neutral-500 uppercase tracking-widest text-sm">
+                  {activeCategory === "Body Wash"
+                    ? "No body washes available right now"
+                    : "No products found in this category"}
+                </p>
                 <button 
                   onClick={() => handleCategoryChange("All")}
                   className="text-primary border-b border-primary pb-1 uppercase tracking-widest text-xs"
                 >
-                  Reset Filters
+                  {activeCategory === "Body Wash" ? "Explore All Products" : "Reset Filters"}
                 </button>
               </div>
             )}

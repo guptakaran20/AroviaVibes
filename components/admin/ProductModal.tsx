@@ -7,6 +7,7 @@ import { Product } from "@/types";
 import { productService } from "@/services/products";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
+import { PRODUCT_CATEGORIES } from "@/constants/categories";
 
 interface ProductModalProps {
   isOpen: boolean;
@@ -209,9 +210,9 @@ export const ProductModal = ({ isOpen, onClose, product, onSuccess }: ProductMod
                     onChange={handleChange}
                     className="w-full bg-black/40 border border-white/10 rounded-xl py-3 px-4 text-sm focus:border-primary outline-none transition-colors appearance-none"
                   >
-                    <option value="Men">Men</option>
-                    <option value="Women">Women</option>
-                    <option value="Unisex">Unisex</option>
+                    {PRODUCT_CATEGORIES.map((category) => (
+                      <option key={category} value={category}>{category}</option>
+                    ))}
                   </select>
                 </div>
               </div>
@@ -317,7 +318,11 @@ export const ProductModal = ({ isOpen, onClose, product, onSuccess }: ProductMod
                 onChange={handleChange}
                 rows={3}
                 className="w-full bg-black/40 border border-white/10 rounded-xl py-3 px-4 text-sm focus:border-primary outline-none transition-colors resize-none"
-                placeholder="Describe the fragrance notes, longevity, and feel..."
+                placeholder={
+                  formData.category === "Body Wash"
+                    ? "Describe the scent, size, ingredients, and feel..."
+                    : "Describe the fragrance notes, longevity, and feel..."
+                }
               />
             </div>
 

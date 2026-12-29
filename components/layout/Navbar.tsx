@@ -46,7 +46,7 @@ export const Navbar = () => {
         </button>
 
         {/* Navigation Links - Desktop */}
-        <div className="hidden lg:flex items-center space-x-8">
+        <div className="hidden lg:flex items-center space-x-5 xl:space-x-8">
           <Link href="/shop" className="text-sm uppercase tracking-widest hover:text-primary transition-colors">
             Shop
           </Link>
@@ -58,6 +58,9 @@ export const Navbar = () => {
           </Link>
           <Link href="/shop?category=Unisex" className="text-sm uppercase tracking-widest hover:text-primary transition-colors">
             Unisex
+          </Link>
+          <Link href="/shop?category=Body+Wash" className="text-sm uppercase whitespace-nowrap tracking-widest hover:text-primary transition-colors">
+            Body Wash
           </Link>
         </div>
 
@@ -119,6 +122,7 @@ export const Navbar = () => {
                 <Link href="/shop?category=Men" onClick={() => setIsMobileMenuOpen(false)} className="text-lg uppercase tracking-widest">Men</Link>
                 <Link href="/shop?category=Women" onClick={() => setIsMobileMenuOpen(false)} className="text-lg uppercase tracking-widest">Women</Link>
                 <Link href="/shop?category=Unisex" onClick={() => setIsMobileMenuOpen(false)} className="text-lg uppercase tracking-widest">Unisex</Link>
+                <Link href="/shop?category=Body+Wash" onClick={() => setIsMobileMenuOpen(false)} className="text-lg uppercase tracking-widest">Body Wash</Link>
               </div>
               <div className="mt-auto border-t border-white/10 pt-8 space-y-4">
                 <Link 
