@@ -78,7 +78,7 @@ export default function ShopContent() {
                     key={cat}
                     onClick={() => handleCategoryChange(cat)}
                     className={cn(
-                      "px-6 py-2 text-xs uppercase tracking-widest whitespace-nowrap transition-all duration-300 relative",
+                      "px-4 xl:px-6 py-2 text-xs uppercase tracking-widest whitespace-nowrap transition-all duration-300 relative",
                       activeCategory === cat 
                         ? "text-primary font-bold" 
                         : "text-neutral-500 hover:text-white"
